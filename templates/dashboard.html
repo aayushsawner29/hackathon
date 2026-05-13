@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Network Security Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+@keyframes slideIn {
+    from { transform: translateX(100px); opacity: 0; }
+    to   { transform: translateX(0);     opacity: 1; }
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    font-family:Arial;
+}
+
+h1{ color:#38bdf8; }
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:18px;
+    border-radius:12px;
+    min-width:180px;
+}
+
+.risk{
+    font-size:24px;
+    font-weight:bold;
+    padding:16px;
+    border-radius:12px;
+    margin:18px auto;
+    width:330px;
+    text-transform:uppercase;
+    transition: background 0.5s ease;
+}
+
+.safe    { background:#14532d; }
+.low     { background:#365314; }
+.warning { background:#854d0e; }
+.danger  { background:#7f1d1d; }
+.critical{ background:#991b1b; }
+
+.chart-box{
+    width:85%;
+    max-width:950px;
+    height:280px;
+    margin:25px auto;
+    background:#111827;
+    padding:15px;
+    border-radius:12px;
+}
+
+canvas{
+    width:100% !important;
+    height:100% !important;
+}
+
+.table-box{
+    width:96%;
+    overflow-x:auto;
+    margin:auto;
+}
+
+table{
+    width:100%;
+    margin:20px auto;
+    border-collapse:collapse;
+    background:#1e293b;
+    font-size:14px;
+}
+
+th,td{
+    padding:10px;
+    border:1px solid #334155;
+    white-space:nowrap;
+}
+
+th{
+    background:#0f172a;
+    color:#38bdf8;
+}
+
+.badge{
+    padding:5px 10px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.badge.safe    { background:#14532d; color:#86efac; }
+.badge.warning { background:#854d0e; color:#fde68a; }
+.badge.danger  { background:#7f1d1d; color:#fca5a5; }
+.badge.critical{ background:#991b1b; color:#fca5a5; }
+
+.alert{
+    background:#1e293b;
+    border-left:5px solid #38bdf8;
+    margin:10px auto;
+    padding:12px;
+    border-radius:8px;
+    width:80%;
+    text-align:left;
+}
+
+.alert.danger-alert  { border-left-color: #ef4444; }
+.alert.warning-alert { border-left-color: #f59e0b; }
+
+.muted{ color:#94a3b8; }
+
+.blocked-box{
+    width:60%;
+    margin:10px auto 30px;
+}
+</style>
+</head>
+
+<body>
+
+<audio id="alertSound" src="/static/alert.mp3" preload="auto"></audio>
+
+<h1>AI-Assisted Network Security Dashboard</h1>
+
+<div id="riskBox" class="risk safe">Current Risk: SAFE</div>
+
+<div class="container">
+    <div class="card">Connectivity: <span id="connectivity">--</span>%</div>
+    <div class="card">Bandwidth: <span id="bandwidth">--</span> KB/s</div>
+    <div class="card">Latency: <span id="latency">--</span> ms</div>
+    <div class="card">Total Alerts: <span id="totalAlerts">0</span></div>
+</div>
+
+<div class="chart-box">
+    <canvas id="chart"></canvas>
+</div>
+
+<h2>Recent IP Activity</h2>
+
+<div class="table-box">
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Source IP</th>
+<th>Destination IP</th>
+<th>Protocol</th>
+<th>Port</th>
+<th>Risk</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="ipTable"></tbody>
+</table>
+</div>
+
+<h2>🚫 Blocked IPs</h2>
+<div class="blocked-box">
+    <div id="blockedList"><p class="muted">No IPs blocked yet</p></div>
+</div>
+
+<h2>Real Suricata IDS Alerts</h2>
+<div id="alerts"></div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
