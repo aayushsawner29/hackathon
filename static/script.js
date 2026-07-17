@@ -87,14 +87,9 @@ async function getStats() {
 function updateRisk(risk) {
     risk = String(risk || "SAFE").toUpperCase();
 
-    const box = document.getElementById("riskBox");
-    box.innerText = "Current Risk: " + risk;
-    box.className = "risk";
-
-    if      (risk === "SAFE")   box.classList.add("safe");
-    else if (risk === "MEDIUM") box.classList.add("medium");
-    else if (risk === "DANGER") box.classList.add("danger");
-    else                        box.classList.add("critical");
+    // Gauge replaces the old text banner — pass the existing risk string as-is.
+    // Audio logic and lastRisk tracking below are unchanged.
+    updateRiskGauge(risk);
 
     const sound = document.getElementById("alertSound");
 

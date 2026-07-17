@@ -3,6 +3,7 @@
 <head>
 <title>AI Network Security Dashboard</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="/static/risk_gauge.js"></script>
 
 <style>
 @keyframes slideIn {
@@ -289,7 +290,7 @@ th {
 </div>
 
 <!-- ── Risk Box ── -->
-<div id="riskBox" class="risk safe" style="margin-top:20px;">Current Risk: SAFE</div>
+<div id="riskBox" style="margin-top:20px;"></div>
 
 <!-- ── Stats Cards ── -->
 <div class="container">
@@ -358,6 +359,7 @@ th {
 </div>
 
 <script src="/static/script.js"></script>
+<script>initRiskGauge();</script>
 
 </body>
 </html>
