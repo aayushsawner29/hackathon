@@ -1,0 +1,10 @@
+# CyberDroidX — Backend Dependencies
+# Install with: pip install -r requirements.txt
+
+flask>=3.1.3
+requests>=2.34.2
+psutil>=7.2.2
+
+# All other imports (os, re, secrets, platform, subprocess, smtplib,
+# threading, json, datetime, email.mime.text) are Python standard library
+# and require no installation.
