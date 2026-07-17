@@ -10,116 +10,270 @@
     to   { transform: translateX(0);     opacity: 1; }
 }
 
-body{
-    background:#0f172a;
-    color:white;
-    text-align:center;
-    font-family:Arial;
+* { box-sizing: border-box; }
+
+body {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
 }
 
-h1{ color:#38bdf8; }
-
-.container{
-    display:flex;
-    justify-content:center;
-    gap:20px;
-    flex-wrap:wrap;
-    margin-top:20px;
+/* ── Top bar with logout ── */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 28px;
+    background: #0d1b2e;
+    border-bottom: 1px solid #1e3a5f;
 }
 
-.card{
-    background:#1e293b;
-    padding:18px;
-    border-radius:12px;
-    min-width:180px;
+.topbar h1 {
+    color: #38bdf8;
+    margin: 0;
+    font-size: 22px;
 }
 
-.risk{
-    font-size:24px;
-    font-weight:bold;
-    padding:16px;
-    border-radius:12px;
-    margin:18px auto;
-    width:330px;
-    text-transform:uppercase;
+.logout-btn {
+    background: #1e293b;
+    color: #f87171;
+    border: 1px solid #f87171;
+    padding: 8px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.logout-btn:hover {
+    background: #7f1d1d;
+    color: white;
+}
+
+/* ── Cards ── */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 18px 24px;
+    border-radius: 12px;
+    min-width: 180px;
+    font-size: 15px;
+}
+
+/* ── Risk box ── */
+.risk {
+    font-size: 24px;
+    font-weight: bold;
+    padding: 16px;
+    border-radius: 12px;
+    margin: 18px auto;
+    width: 350px;
+    text-transform: uppercase;
     transition: background 0.5s ease;
 }
 
-.safe    { background:#14532d; }
-.low     { background:#365314; }
-.warning { background:#854d0e; }
-.danger  { background:#7f1d1d; }
-.critical{ background:#991b1b; }
+.safe     { background: #14532d; }
+.medium   { background: #854d0e; }
+.danger   { background: #7f1d1d; }
+.critical { background: #991b1b; }
 
-.chart-box{
-    width:85%;
-    max-width:950px;
-    height:280px;
-    margin:25px auto;
-    background:#111827;
-    padding:15px;
-    border-radius:12px;
+/* ── Chart ── */
+.chart-box {
+    width: 85%;
+    max-width: 950px;
+    height: 280px;
+    margin: 25px auto;
+    background: #111827;
+    padding: 15px;
+    border-radius: 12px;
 }
 
-canvas{
-    width:100% !important;
-    height:100% !important;
+canvas {
+    width: 100% !important;
+    height: 100% !important;
 }
 
-.table-box{
-    width:96%;
-    overflow-x:auto;
-    margin:auto;
+/* ── Tables ── */
+.table-box {
+    width: 96%;
+    overflow-x: auto;
+    margin: auto;
 }
 
-table{
-    width:100%;
-    margin:20px auto;
-    border-collapse:collapse;
-    background:#1e293b;
-    font-size:14px;
+table {
+    width: 100%;
+    margin: 10px auto 20px;
+    border-collapse: collapse;
+    background: #1e293b;
+    font-size: 14px;
 }
 
-th,td{
-    padding:10px;
-    border:1px solid #334155;
-    white-space:nowrap;
+th, td {
+    padding: 10px;
+    border: 1px solid #334155;
+    white-space: nowrap;
 }
 
-th{
-    background:#0f172a;
-    color:#38bdf8;
+th {
+    background: #0f172a;
+    color: #38bdf8;
 }
 
-.badge{
-    padding:5px 10px;
-    border-radius:8px;
-    font-weight:bold;
+/* ── Badges ── */
+.badge {
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 12px;
 }
 
-.badge.safe    { background:#14532d; color:#86efac; }
-.badge.warning { background:#854d0e; color:#fde68a; }
-.badge.danger  { background:#7f1d1d; color:#fca5a5; }
-.badge.critical{ background:#991b1b; color:#fca5a5; }
+.badge.safe    { background: #14532d; color: #86efac; }
+.badge.medium  { background: #854d0e; color: #fde68a; }
+.badge.danger  { background: #7f1d1d; color: #fca5a5; }
+.badge.critical{ background: #991b1b; color: #fca5a5; }
 
-.alert{
-    background:#1e293b;
-    border-left:5px solid #38bdf8;
-    margin:10px auto;
-    padding:12px;
-    border-radius:8px;
-    width:80%;
-    text-align:left;
+/* ── Alert boxes ── */
+.alert {
+    background: #1e293b;
+    border-left: 5px solid #38bdf8;
+    margin: 10px auto;
+    padding: 12px 16px;
+    border-radius: 8px;
+    width: 80%;
+    text-align: left;
 }
 
 .alert.danger-alert  { border-left-color: #ef4444; }
-.alert.warning-alert { border-left-color: #f59e0b; }
+.alert.medium-alert  { border-left-color: #f59e0b; }
 
-.muted{ color:#94a3b8; }
+.muted { color: #94a3b8; }
 
-.blocked-box{
-    width:60%;
-    margin:10px auto 30px;
+/* ── Blocked IPs ── */
+.blocked-box {
+    width: 60%;
+    margin: 10px auto 30px;
+}
+
+/* ── Tabs ── */
+.tab-bar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 24px auto 0;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    background: #1e293b;
+    color: #94a3b8;
+    border: 1px solid #334155;
+    padding: 9px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+.tab-btn.active, .tab-btn:hover {
+    background: #0ea5e9;
+    color: white;
+    border-color: #0ea5e9;
+}
+
+.tab-content { display: none; min-height: 200px; padding-bottom: 40px; }
+.tab-content.active { display: block; }
+
+/* ── Export button ── */
+.export-btn {
+    background: #1d4ed8;
+    color: white;
+    border: none;
+    padding: 9px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 10px 8px;
+    transition: background 0.2s;
+}
+
+.export-btn:hover { background: #1e40af; }
+
+/* ── Suricata raw log ── */
+.log-box {
+    width: 88%;
+    margin: 10px auto 30px;
+    background: #0d1117;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 14px;
+    text-align: left;
+    max-height: 420px;
+    overflow-y: auto;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.log-line { margin: 2px 0; color: #94a3b8; }
+.log-line.notice { color: #38bdf8; }
+.log-line.warning { color: #f59e0b; }
+.log-line.error { color: #ef4444; }
+
+.refresh-log-btn {
+    background: #1e293b;
+    color: #38bdf8;
+    border: 1px solid #38bdf8;
+    padding: 7px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    margin: 8px;
+}
+
+/* ── IP Reputation Badge ── */
+.rep-box {
+    margin-top: 10px;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 13px;
+    text-align: left;
+}
+
+.rep-score-bar {
+    height: 8px;
+    border-radius: 4px;
+    margin: 6px 0 4px;
+    background: #1e293b;
+    overflow: hidden;
+}
+
+.rep-score-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+
+.rep-loading {
+    color: #94a3b8;
+    font-size: 12px;
+    font-style: italic;
 }
 </style>
 </head>
@@ -128,47 +282,80 @@ th{
 
 <audio id="alertSound" src="/static/alert.mp3" preload="auto"></audio>
 
-<h1>AI-Assisted Network Security Dashboard</h1>
-
-<div id="riskBox" class="risk safe">Current Risk: SAFE</div>
-
-<div class="container">
-    <div class="card">Connectivity: <span id="connectivity">--</span>%</div>
-    <div class="card">Bandwidth: <span id="bandwidth">--</span> KB/s</div>
-    <div class="card">Latency: <span id="latency">--</span> ms</div>
-    <div class="card">Total Alerts: <span id="totalAlerts">0</span></div>
+<!-- ── Top Bar with Logout ── -->
+<div class="topbar">
+    <h1>🛡️ CyberDroidX — AI Network Security Dashboard</h1>
+    <a href="/logout" class="logout-btn">🔴 Logout</a>
 </div>
 
+<!-- ── Risk Box ── -->
+<div id="riskBox" class="risk safe" style="margin-top:20px;">Current Risk: SAFE</div>
+
+<!-- ── Stats Cards ── -->
+<div class="container">
+    <div class="card">📡 Connectivity: <span id="connectivity">--</span>%</div>
+    <div class="card">📶 Bandwidth: <span id="bandwidth">--</span> KB/s</div>
+    <div class="card">⏱️ Latency: <span id="latency">--</span> ms</div>
+    <div class="card">🚨 Total Alerts: <span id="totalAlerts">0</span></div>
+</div>
+
+<!-- ── Bandwidth Chart ── -->
 <div class="chart-box">
     <canvas id="chart"></canvas>
 </div>
 
-<h2>Recent IP Activity</h2>
-
-<div class="table-box">
-<table>
-<thead>
-<tr>
-<th>Time</th>
-<th>Source IP</th>
-<th>Destination IP</th>
-<th>Protocol</th>
-<th>Port</th>
-<th>Risk</th>
-<th>Action</th>
-</tr>
-</thead>
-<tbody id="ipTable"></tbody>
-</table>
+<!-- ── Tab Navigation ── -->
+<div class="tab-bar">
+    <button class="tab-btn active" onclick="showTab('tab-activity', this)">📋 IP Activity</button>
+    <button class="tab-btn" onclick="showTab('tab-blocked', this)">🚫 Blocked IPs</button>
+    <button class="tab-btn" onclick="showTab('tab-alerts', this)">⚠️ IDS Alerts</button>
+    <button class="tab-btn" onclick="showTab('tab-rawlog', this); loadSuricataLog()">📄 Suricata Raw Log</button>
 </div>
 
-<h2>🚫 Blocked IPs</h2>
-<div class="blocked-box">
-    <div id="blockedList"><p class="muted">No IPs blocked yet</p></div>
+<!-- ── Tab: IP Activity ── -->
+<div id="tab-activity" class="tab-content active">
+    <h2>Recent IP Activity</h2>
+    <div class="table-box">
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Source IP</th>
+                    <th>Destination IP</th>
+                    <th>Protocol</th>
+                    <th>Port</th>
+                    <th>Risk</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="ipTable"></tbody>
+        </table>
+    </div>
 </div>
 
-<h2>Real Suricata IDS Alerts</h2>
-<div id="alerts"></div>
+<!-- ── Tab: Blocked IPs ── -->
+<div id="tab-blocked" class="tab-content">
+    <h2>🚫 Blocked IPs</h2>
+    <div class="blocked-box">
+        <div id="blockedList"><p class="muted">No IPs blocked yet</p></div>
+    </div>
+</div>
+
+<!-- ── Tab: IDS Alerts ── -->
+<div id="tab-alerts" class="tab-content">
+    <h2>⚠️ Real Suricata IDS Alerts</h2>
+    <button class="export-btn" onclick="exportAlertsCSV()">⬇️ Export Alerts as CSV</button>
+    <div id="alerts"></div>
+</div>
+
+<!-- ── Tab: Raw Suricata Log ── -->
+<div id="tab-rawlog" class="tab-content">
+    <h2>📄 Suricata Raw System Log</h2>
+    <button class="refresh-log-btn" onclick="loadSuricataLog()">🔄 Refresh Log</button>
+    <div class="log-box" id="rawLogBox">
+        <p class="muted">Click the tab to load Suricata logs...</p>
+    </div>
+</div>
 
 <script src="/static/script.js"></script>
 

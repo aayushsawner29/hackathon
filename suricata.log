@@ -1,692 +1,186 @@
-[11504 - Suricata-Main] 2026-05-03 11:25:21 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[11504 - Suricata-Main] 2026-05-03 11:25:21 Info: cpu: CPUs/cores online: 12
-[11504 - Suricata-Main] 2026-05-03 11:25:21 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[11504 - Suricata-Main] 2026-05-03 11:25:21 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[11504 - Suricata-Main] 2026-05-03 11:25:21 Info: suricata: Setting engine mode to IDS mode by default
-[11504 - Suricata-Main] 2026-05-03 11:25:21 Info: exception-policy: master exception-policy set to: auto
-[11504 - Suricata-Main] 2026-05-03 11:25:22 Info: win32-syscall: Found an MTU of 1450 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[11504 - Suricata-Main] 2026-05-03 11:25:22 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[11504 - Suricata-Main] 2026-05-03 11:25:22 Info: logopenfile: fast output device (regular) initialized: fast.log
-[11504 - Suricata-Main] 2026-05-03 11:25:22 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[11504 - Suricata-Main] 2026-05-03 11:25:22 Info: logopenfile: stats output device (regular) initialized: stats.log
-[11504 - Suricata-Main] 2026-05-03 11:25:22 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[11504 - Suricata-Main] 2026-05-03 11:25:22 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[11504 - Suricata-Main] 2026-05-03 11:25:22 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[11504 - Suricata-Main] 2026-05-03 11:25:22 Info: runmodes: Using 1 live device(s).
-[19732 - RX#01-\Dev..593] 2026-05-03 11:25:22 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[19732 - RX#01-\Dev..593] 2026-05-03 11:25:22 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1474
-[11504 - Suricata-Main] 2026-05-03 11:25:22 Warning: suricata: setrlimit unavailable.
-[11504 - Suricata-Main] 2026-05-03 11:25:22 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[19732 - RX#01-\Dev..593] 2026-05-03 11:25:51 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Info: cpu: CPUs/cores online: 12
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Info: suricata: Setting engine mode to IDS mode by default
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Info: exception-policy: master exception-policy set to: auto
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Info: win32-syscall: Found an MTU of 1450 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Info: logopenfile: fast output device (regular) initialized: fast.log
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Info: logopenfile: stats output device (regular) initialized: stats.log
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[19192 - Suricata-Main] 2026-05-03 11:32:33 Info: runmodes: Using 1 live device(s).
-[11640 - RX#01-\Dev..593] 2026-05-03 11:32:33 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[11640 - RX#01-\Dev..593] 2026-05-03 11:32:34 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1474
-[19192 - Suricata-Main] 2026-05-03 11:32:34 Warning: suricata: setrlimit unavailable.
-[19192 - Suricata-Main] 2026-05-03 11:32:34 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[11640 - RX#01-\Dev..593] 2026-05-03 11:33:12 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Info: cpu: CPUs/cores online: 12
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Info: suricata: Setting engine mode to IDS mode by default
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Info: exception-policy: master exception-policy set to: auto
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Info: win32-syscall: Found an MTU of 1450 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Info: logopenfile: fast output device (regular) initialized: fast.log
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Info: logopenfile: stats output device (regular) initialized: stats.log
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Info: runmodes: Using 1 live device(s).
-[15396 - RX#01-\Dev..593] 2026-05-03 11:39:01 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[15396 - RX#01-\Dev..593] 2026-05-03 11:39:01 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1474
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Warning: suricata: setrlimit unavailable.
-[14060 - Suricata-Main] 2026-05-03 11:39:01 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[15396 - RX#01-\Dev..593] 2026-05-03 11:40:05 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Info: cpu: CPUs/cores online: 12
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Info: suricata: Setting engine mode to IDS mode by default
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Info: exception-policy: master exception-policy set to: auto
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Info: win32-syscall: Found an MTU of 1450 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Info: logopenfile: fast output device (regular) initialized: fast.log
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Info: logopenfile: stats output device (regular) initialized: stats.log
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Info: runmodes: Using 1 live device(s).
-[12356 - RX#01-\Dev..593] 2026-05-03 11:43:16 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[12356 - RX#01-\Dev..593] 2026-05-03 11:43:16 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1474
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Warning: suricata: setrlimit unavailable.
-[10464 - Suricata-Main] 2026-05-03 11:43:16 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[12356 - RX#01-\Dev..593] 2026-05-03 11:43:46 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Info: cpu: CPUs/cores online: 12
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Info: suricata: Setting engine mode to IDS mode by default
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Info: exception-policy: master exception-policy set to: auto
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Info: win32-syscall: Found an MTU of 1450 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Info: logopenfile: fast output device (regular) initialized: fast.log
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Info: logopenfile: stats output device (regular) initialized: stats.log
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[5532 - Suricata-Main] 2026-05-03 11:50:55 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[5532 - Suricata-Main] 2026-05-03 11:50:56 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[5532 - Suricata-Main] 2026-05-03 11:50:56 Info: runmodes: Using 1 live device(s).
-[7952 - RX#01-\Dev..593] 2026-05-03 11:50:56 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[7952 - RX#01-\Dev..593] 2026-05-03 11:50:56 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1474
-[5532 - Suricata-Main] 2026-05-03 11:50:56 Warning: suricata: setrlimit unavailable.
-[5532 - Suricata-Main] 2026-05-03 11:50:56 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[7952 - RX#01-\Dev..593] 2026-05-03 11:51:17 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[9820 - Suricata-Main] 2026-05-03 11:55:46 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[9820 - Suricata-Main] 2026-05-03 11:55:46 Info: cpu: CPUs/cores online: 12
-[9820 - Suricata-Main] 2026-05-03 11:55:46 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[9820 - Suricata-Main] 2026-05-03 11:55:46 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[9820 - Suricata-Main] 2026-05-03 11:55:46 Info: suricata: Setting engine mode to IDS mode by default
-[9820 - Suricata-Main] 2026-05-03 11:55:46 Info: exception-policy: master exception-policy set to: auto
-[9820 - Suricata-Main] 2026-05-03 11:55:46 Info: win32-syscall: Found an MTU of 1450 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[9820 - Suricata-Main] 2026-05-03 11:55:46 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[9820 - Suricata-Main] 2026-05-03 11:55:47 Info: logopenfile: fast output device (regular) initialized: fast.log
-[9820 - Suricata-Main] 2026-05-03 11:55:47 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[9820 - Suricata-Main] 2026-05-03 11:55:47 Info: logopenfile: stats output device (regular) initialized: stats.log
-[9820 - Suricata-Main] 2026-05-03 11:55:47 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[9820 - Suricata-Main] 2026-05-03 11:55:47 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[9820 - Suricata-Main] 2026-05-03 11:55:47 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[9820 - Suricata-Main] 2026-05-03 11:55:47 Info: runmodes: Using 1 live device(s).
-[9236 - RX#01-\Dev..593] 2026-05-03 11:55:47 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[9236 - RX#01-\Dev..593] 2026-05-03 11:55:47 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1474
-[9820 - Suricata-Main] 2026-05-03 11:55:47 Warning: suricata: setrlimit unavailable.
-[9820 - Suricata-Main] 2026-05-03 11:55:47 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[9236 - RX#01-\Dev..593] 2026-05-03 11:56:43 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Info: cpu: CPUs/cores online: 12
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Info: suricata: Setting engine mode to IDS mode by default
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Info: exception-policy: master exception-policy set to: auto
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Info: logopenfile: fast output device (regular) initialized: fast.log
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Info: logopenfile: stats output device (regular) initialized: stats.log
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Info: runmodes: Using 1 live device(s).
-[4732 - RX#01-\Dev..593] 2026-05-03 22:24:06 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[4732 - RX#01-\Dev..593] 2026-05-03 22:24:06 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Warning: suricata: setrlimit unavailable.
-[6656 - Suricata-Main] 2026-05-03 22:24:06 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[4732 - RX#01-\Dev..593] 2026-05-03 22:24:26 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Info: cpu: CPUs/cores online: 12
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Info: suricata: Setting engine mode to IDS mode by default
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Info: exception-policy: master exception-policy set to: auto
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Info: logopenfile: fast output device (regular) initialized: fast.log
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Info: logopenfile: stats output device (regular) initialized: stats.log
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[10196 - Suricata-Main] 2026-05-04 16:02:46 Info: runmodes: Using 1 live device(s).
-[23804 - RX#01-\Dev..593] 2026-05-04 16:02:47 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[23804 - RX#01-\Dev..593] 2026-05-04 16:02:47 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[10196 - Suricata-Main] 2026-05-04 16:02:47 Warning: suricata: setrlimit unavailable.
-[10196 - Suricata-Main] 2026-05-04 16:02:47 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[23804 - RX#01-\Dev..593] 2026-05-04 16:03:48 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Info: cpu: CPUs/cores online: 12
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Info: suricata: Setting engine mode to IDS mode by default
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Info: exception-policy: master exception-policy set to: auto
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Info: logopenfile: fast output device (regular) initialized: fast.log
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Info: logopenfile: stats output device (regular) initialized: stats.log
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Info: runmodes: Using 1 live device(s).
-[3160 - RX#01-\Dev..593] 2026-05-05 13:37:27 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[3160 - RX#01-\Dev..593] 2026-05-05 13:37:27 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Warning: suricata: setrlimit unavailable.
-[7636 - Suricata-Main] 2026-05-05 13:37:27 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[3160 - RX#01-\Dev..593] 2026-05-05 13:37:40 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[7636 - Suricata-Main] 2026-05-05 13:37:47 Notice: suricata: Signal Received.  Stopping engine.
-[7636 - Suricata-Main] 2026-05-05 13:37:49 Info: suricata: time elapsed 21.850s
-[3160 - RX#01-\Dev..593] 2026-05-05 13:37:50 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: packets 2360, bytes 558780
-[3160 - RX#01-\Dev..593] 2026-05-05 13:37:50 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: pcap total:2650 recv:2650 drop:0 (0.0%)
-[7636 - Suricata-Main] 2026-05-05 13:37:50 Info: counters: Alerts: 40
-[7636 - Suricata-Main] 2026-05-05 13:37:50 Notice: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: packets: 2360, drops: 0 (0.00%), invalid chksum: 0
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Info: cpu: CPUs/cores online: 12
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Info: suricata: Setting engine mode to IDS mode by default
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Info: exception-policy: master exception-policy set to: auto
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Info: logopenfile: fast output device (regular) initialized: fast.log
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Info: logopenfile: stats output device (regular) initialized: stats.log
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[13484 - Suricata-Main] 2026-05-05 13:39:07 Info: runmodes: Using 1 live device(s).
-[4340 - RX#01-\Dev..593] 2026-05-05 13:39:07 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[4340 - RX#01-\Dev..593] 2026-05-05 13:39:07 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[13484 - Suricata-Main] 2026-05-05 13:39:08 Warning: suricata: setrlimit unavailable.
-[13484 - Suricata-Main] 2026-05-05 13:39:08 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[4340 - RX#01-\Dev..593] 2026-05-05 13:39:12 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Info: cpu: CPUs/cores online: 12
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Info: suricata: Setting engine mode to IDS mode by default
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Info: exception-policy: master exception-policy set to: auto
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Info: logopenfile: fast output device (regular) initialized: fast.log
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Info: logopenfile: stats output device (regular) initialized: stats.log
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[12868 - Suricata-Main] 2026-05-05 13:45:45 Info: runmodes: Using 1 live device(s).
-[12648 - RX#01-\Dev..593] 2026-05-05 13:45:45 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[12648 - RX#01-\Dev..593] 2026-05-05 13:45:45 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[12868 - Suricata-Main] 2026-05-05 13:45:46 Warning: suricata: setrlimit unavailable.
-[12868 - Suricata-Main] 2026-05-05 13:45:46 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[12648 - RX#01-\Dev..593] 2026-05-05 13:46:00 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Info: cpu: CPUs/cores online: 12
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Info: suricata: Setting engine mode to IDS mode by default
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Info: exception-policy: master exception-policy set to: auto
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Info: logopenfile: fast output device (regular) initialized: fast.log
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Info: logopenfile: stats output device (regular) initialized: stats.log
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Info: runmodes: Using 1 live device(s).
-[11976 - RX#01-\Dev..593] 2026-05-05 14:12:11 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[11976 - RX#01-\Dev..593] 2026-05-05 14:12:11 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Warning: suricata: setrlimit unavailable.
-[7828 - Suricata-Main] 2026-05-05 14:12:11 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[11976 - RX#01-\Dev..593] 2026-05-05 14:12:59 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[11976 - RX#01-\Dev..593] 2026-05-05 14:13:37 Error: pcap: error code -1 The interface disappeared (error code ERROR_DEVICE_REMOVED/STATUS_DEVICE_REMOVED)
-[11976 - RX#01-\Dev..593] 2026-05-05 14:13:37 Error: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: could not create a new pcap handler, error Error opening adapter: Network interface was not found.  (2150891563)
-[11976 - RX#01-\Dev..593] 2026-05-05 14:13:38 Error: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: could not create a new pcap handler, error Error opening adapter: Network interface was not found.  (2150891563)
-[11976 - RX#01-\Dev..593] 2026-05-05 14:13:38 Error: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: could not create a new pcap handler, error Error opening adapter: Network interface was not found.  (2150891563)
-[11976 - RX#01-\Dev..593] 2026-05-05 14:13:39 Error: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: could not create a new pcap handler, error Error opening adapter: Network interface was not found.  (2150891563)
-[11976 - RX#01-\Dev..593] 2026-05-05 14:13:40 Error: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: could not create a new pcap handler, error Error opening adapter: Network interface was not found.  (2150891563)
-[11976 - RX#01-\Dev..593] 2026-05-05 14:13:40 Error: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: could not create a new pcap handler, error Error opening adapter: Network interface was not found.  (2150891563)
-[11976 - RX#01-\Dev..593] 2026-05-05 14:13:41 Error: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: could not create a new pcap handler, error Error opening adapter: Network interface was not found.  (2150891563)
-[11976 - RX#01-\Dev..593] 2026-05-05 14:13:41 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[11976 - RX#01-\Dev..593] 2026-05-05 14:13:41 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: interface recovered, state is now "up"
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Info: cpu: CPUs/cores online: 12
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Info: suricata: Setting engine mode to IDS mode by default
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Info: exception-policy: master exception-policy set to: auto
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Info: logopenfile: fast output device (regular) initialized: fast.log
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Info: logopenfile: stats output device (regular) initialized: stats.log
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[21632 - Suricata-Main] 2026-05-05 15:14:24 Info: runmodes: Using 1 live device(s).
-[21940 - RX#01-\Dev..593] 2026-05-05 15:14:24 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[21940 - RX#01-\Dev..593] 2026-05-05 15:14:25 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[21632 - Suricata-Main] 2026-05-05 15:14:25 Warning: suricata: setrlimit unavailable.
-[21632 - Suricata-Main] 2026-05-05 15:14:25 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[21940 - RX#01-\Dev..593] 2026-05-05 15:14:34 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Info: cpu: CPUs/cores online: 12
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Info: suricata: Setting engine mode to IDS mode by default
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Info: exception-policy: master exception-policy set to: auto
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Info: logopenfile: fast output device (regular) initialized: fast.log
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Info: logopenfile: stats output device (regular) initialized: stats.log
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[22216 - Suricata-Main] 2026-05-05 16:09:40 Info: runmodes: Using 1 live device(s).
-[21456 - RX#01-\Dev..593] 2026-05-05 16:09:40 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[21456 - RX#01-\Dev..593] 2026-05-05 16:09:40 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[22216 - Suricata-Main] 2026-05-05 16:09:41 Warning: suricata: setrlimit unavailable.
-[22216 - Suricata-Main] 2026-05-05 16:09:41 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[21456 - RX#01-\Dev..593] 2026-05-05 16:11:07 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[7664 - Suricata-Main] 2026-05-05 20:29:35 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[7664 - Suricata-Main] 2026-05-05 20:29:35 Info: cpu: CPUs/cores online: 12
-[7664 - Suricata-Main] 2026-05-05 20:29:35 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[7664 - Suricata-Main] 2026-05-05 20:29:35 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[7664 - Suricata-Main] 2026-05-05 20:29:35 Info: suricata: Setting engine mode to IDS mode by default
-[7664 - Suricata-Main] 2026-05-05 20:29:35 Info: exception-policy: master exception-policy set to: auto
-[7664 - Suricata-Main] 2026-05-05 20:29:35 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[7664 - Suricata-Main] 2026-05-05 20:29:35 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[7664 - Suricata-Main] 2026-05-05 20:29:36 Info: logopenfile: fast output device (regular) initialized: fast.log
-[7664 - Suricata-Main] 2026-05-05 20:29:36 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[7664 - Suricata-Main] 2026-05-05 20:29:36 Info: logopenfile: stats output device (regular) initialized: stats.log
-[7664 - Suricata-Main] 2026-05-05 20:29:36 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[7664 - Suricata-Main] 2026-05-05 20:29:36 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[7664 - Suricata-Main] 2026-05-05 20:29:36 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[7664 - Suricata-Main] 2026-05-05 20:29:36 Info: runmodes: Using 1 live device(s).
-[16856 - RX#01-\Dev..593] 2026-05-05 20:29:36 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[16856 - RX#01-\Dev..593] 2026-05-05 20:29:36 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[7664 - Suricata-Main] 2026-05-05 20:29:36 Warning: suricata: setrlimit unavailable.
-[7664 - Suricata-Main] 2026-05-05 20:29:36 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[16856 - RX#01-\Dev..593] 2026-05-05 20:30:14 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Info: cpu: CPUs/cores online: 12
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Info: suricata: Setting engine mode to IDS mode by default
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Info: exception-policy: master exception-policy set to: auto
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Info: logopenfile: fast output device (regular) initialized: fast.log
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Info: logopenfile: stats output device (regular) initialized: stats.log
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Info: runmodes: Using 1 live device(s).
-[13364 - RX#01-\Dev..593] 2026-05-05 20:42:23 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[13364 - RX#01-\Dev..593] 2026-05-05 20:42:23 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Warning: suricata: setrlimit unavailable.
-[18860 - Suricata-Main] 2026-05-05 20:42:23 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[13364 - RX#01-\Dev..593] 2026-05-05 20:43:38 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Info: cpu: CPUs/cores online: 12
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Info: suricata: Setting engine mode to IDS mode by default
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Info: exception-policy: master exception-policy set to: auto
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Info: logopenfile: fast output device (regular) initialized: fast.log
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Info: logopenfile: stats output device (regular) initialized: stats.log
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[6724 - Suricata-Main] 2026-05-05 21:49:23 Info: runmodes: Using 1 live device(s).
-[22340 - RX#01-\Dev..593] 2026-05-05 21:49:23 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[22340 - RX#01-\Dev..593] 2026-05-05 21:49:23 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[6724 - Suricata-Main] 2026-05-05 21:49:24 Warning: suricata: setrlimit unavailable.
-[6724 - Suricata-Main] 2026-05-05 21:49:24 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[22340 - RX#01-\Dev..593] 2026-05-05 21:50:04 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[1632 - Suricata-Main] 2026-05-05 22:19:03 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[1632 - Suricata-Main] 2026-05-05 22:19:03 Info: cpu: CPUs/cores online: 12
-[1632 - Suricata-Main] 2026-05-05 22:19:03 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[1632 - Suricata-Main] 2026-05-05 22:19:03 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[1632 - Suricata-Main] 2026-05-05 22:19:03 Info: suricata: Setting engine mode to IDS mode by default
-[1632 - Suricata-Main] 2026-05-05 22:19:03 Info: exception-policy: master exception-policy set to: auto
-[1632 - Suricata-Main] 2026-05-05 22:19:03 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[1632 - Suricata-Main] 2026-05-05 22:19:03 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[1632 - Suricata-Main] 2026-05-05 22:19:03 Info: logopenfile: fast output device (regular) initialized: fast.log
-[1632 - Suricata-Main] 2026-05-05 22:19:03 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[1632 - Suricata-Main] 2026-05-05 22:19:03 Info: logopenfile: stats output device (regular) initialized: stats.log
-[1632 - Suricata-Main] 2026-05-05 22:19:04 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[1632 - Suricata-Main] 2026-05-05 22:19:04 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[1632 - Suricata-Main] 2026-05-05 22:19:04 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[1632 - Suricata-Main] 2026-05-05 22:19:04 Info: runmodes: Using 1 live device(s).
-[17412 - RX#01-\Dev..593] 2026-05-05 22:19:04 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[17412 - RX#01-\Dev..593] 2026-05-05 22:19:04 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[1632 - Suricata-Main] 2026-05-05 22:19:04 Warning: suricata: setrlimit unavailable.
-[1632 - Suricata-Main] 2026-05-05 22:19:04 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[17412 - RX#01-\Dev..593] 2026-05-05 22:20:01 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Info: cpu: CPUs/cores online: 12
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Info: suricata: Setting engine mode to IDS mode by default
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Info: exception-policy: master exception-policy set to: auto
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Info: logopenfile: fast output device (regular) initialized: fast.log
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Info: logopenfile: stats output device (regular) initialized: stats.log
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[18320 - Suricata-Main] 2026-05-06 07:36:44 Info: runmodes: Using 1 live device(s).
-[21320 - RX#01-\Dev..593] 2026-05-06 07:36:44 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[21320 - RX#01-\Dev..593] 2026-05-06 07:36:44 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[18320 - Suricata-Main] 2026-05-06 07:36:45 Warning: suricata: setrlimit unavailable.
-[21320 - RX#01-\Dev..593] 2026-05-06 07:36:45 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[18320 - Suricata-Main] 2026-05-06 07:36:45 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Info: cpu: CPUs/cores online: 12
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Info: suricata: Setting engine mode to IDS mode by default
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Info: exception-policy: master exception-policy set to: auto
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Info: logopenfile: fast output device (regular) initialized: fast.log
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Info: logopenfile: stats output device (regular) initialized: stats.log
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[14084 - Suricata-Main] 2026-05-06 07:45:18 Info: runmodes: Using 1 live device(s).
-[9048 - RX#01-\Dev..593] 2026-05-06 07:45:18 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[9048 - RX#01-\Dev..593] 2026-05-06 07:45:18 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[14084 - Suricata-Main] 2026-05-06 07:45:19 Warning: suricata: setrlimit unavailable.
-[14084 - Suricata-Main] 2026-05-06 07:45:19 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Info: cpu: CPUs/cores online: 12
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Info: suricata: Setting engine mode to IDS mode by default
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Info: exception-policy: master exception-policy set to: auto
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Info: logopenfile: fast output device (regular) initialized: fast.log
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Info: logopenfile: stats output device (regular) initialized: stats.log
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Info: runmodes: Using 1 live device(s).
-[19572 - RX#01-\Dev..593] 2026-05-06 07:45:35 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[19572 - RX#01-\Dev..593] 2026-05-06 07:45:35 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Warning: suricata: setrlimit unavailable.
-[18624 - Suricata-Main] 2026-05-06 07:45:35 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Info: cpu: CPUs/cores online: 12
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Info: suricata: Setting engine mode to IDS mode by default
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Info: exception-policy: master exception-policy set to: auto
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Info: logopenfile: fast output device (regular) initialized: fast.log
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Info: logopenfile: stats output device (regular) initialized: stats.log
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Info: runmodes: Using 1 live device(s).
-[18932 - RX#01-\Dev..593] 2026-05-06 12:58:06 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[18932 - RX#01-\Dev..593] 2026-05-06 12:58:06 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Warning: suricata: setrlimit unavailable.
-[12896 - Suricata-Main] 2026-05-06 12:58:06 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[18932 - RX#01-\Dev..593] 2026-05-06 12:58:16 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Info: cpu: CPUs/cores online: 12
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Info: suricata: Setting engine mode to IDS mode by default
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Info: exception-policy: master exception-policy set to: auto
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Info: logopenfile: fast output device (regular) initialized: fast.log
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Info: logopenfile: stats output device (regular) initialized: stats.log
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[17972 - Suricata-Main] 2026-05-06 13:01:23 Info: runmodes: Using 1 live device(s).
-[5072 - RX#01-\Dev..593] 2026-05-06 13:01:23 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[5072 - RX#01-\Dev..593] 2026-05-06 13:01:23 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[17972 - Suricata-Main] 2026-05-06 13:01:24 Warning: suricata: setrlimit unavailable.
-[17972 - Suricata-Main] 2026-05-06 13:01:24 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[5072 - RX#01-\Dev..593] 2026-05-06 13:01:42 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[13344 - Suricata-Main] 2026-05-06 13:14:54 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[13344 - Suricata-Main] 2026-05-06 13:14:54 Info: cpu: CPUs/cores online: 12
-[13344 - Suricata-Main] 2026-05-06 13:14:54 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[13344 - Suricata-Main] 2026-05-06 13:14:54 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[13344 - Suricata-Main] 2026-05-06 13:14:54 Info: suricata: Setting engine mode to IDS mode by default
-[13344 - Suricata-Main] 2026-05-06 13:14:54 Info: exception-policy: master exception-policy set to: auto
-[13344 - Suricata-Main] 2026-05-06 13:14:55 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[13344 - Suricata-Main] 2026-05-06 13:14:55 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[13344 - Suricata-Main] 2026-05-06 13:14:55 Info: logopenfile: fast output device (regular) initialized: fast.log
-[13344 - Suricata-Main] 2026-05-06 13:14:55 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[13344 - Suricata-Main] 2026-05-06 13:14:55 Info: logopenfile: stats output device (regular) initialized: stats.log
-[13344 - Suricata-Main] 2026-05-06 13:14:55 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[13344 - Suricata-Main] 2026-05-06 13:14:55 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[13344 - Suricata-Main] 2026-05-06 13:14:55 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[13344 - Suricata-Main] 2026-05-06 13:14:55 Info: runmodes: Using 1 live device(s).
-[7836 - RX#01-\Dev..593] 2026-05-06 13:14:55 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[7836 - RX#01-\Dev..593] 2026-05-06 13:14:55 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[13344 - Suricata-Main] 2026-05-06 13:14:55 Warning: suricata: setrlimit unavailable.
-[13344 - Suricata-Main] 2026-05-06 13:14:55 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[7836 - RX#01-\Dev..593] 2026-05-06 13:15:08 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Info: cpu: CPUs/cores online: 12
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Info: suricata: Setting engine mode to IDS mode by default
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Info: exception-policy: master exception-policy set to: auto
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Info: logopenfile: fast output device (regular) initialized: fast.log
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Info: logopenfile: stats output device (regular) initialized: stats.log
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[6848 - Suricata-Main] 2026-05-06 20:52:25 Info: runmodes: Using 1 live device(s).
-[15048 - RX#01-\Dev..593] 2026-05-06 20:52:25 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[15048 - RX#01-\Dev..593] 2026-05-06 20:52:26 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[6848 - Suricata-Main] 2026-05-06 20:52:26 Warning: suricata: setrlimit unavailable.
-[6848 - Suricata-Main] 2026-05-06 20:52:26 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[15048 - RX#01-\Dev..593] 2026-05-06 20:52:40 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Info: cpu: CPUs/cores online: 12
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Info: suricata: Setting engine mode to IDS mode by default
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Info: exception-policy: master exception-policy set to: auto
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Info: logopenfile: fast output device (regular) initialized: fast.log
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Info: logopenfile: stats output device (regular) initialized: stats.log
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[1684 - Suricata-Main] 2026-05-06 21:38:43 Info: runmodes: Using 1 live device(s).
-[18672 - RX#01-\Dev..593] 2026-05-06 21:38:43 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[18672 - RX#01-\Dev..593] 2026-05-06 21:38:44 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[1684 - Suricata-Main] 2026-05-06 21:38:44 Warning: suricata: setrlimit unavailable.
-[1684 - Suricata-Main] 2026-05-06 21:38:44 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[18672 - RX#01-\Dev..593] 2026-05-06 21:39:31 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Info: cpu: CPUs/cores online: 12
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Info: suricata: Setting engine mode to IDS mode by default
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Info: exception-policy: master exception-policy set to: auto
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Info: logopenfile: fast output device (regular) initialized: fast.log
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Info: logopenfile: stats output device (regular) initialized: stats.log
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Info: runmodes: Using 1 live device(s).
-[9856 - RX#01-\Dev..593] 2026-05-06 21:44:48 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[9856 - RX#01-\Dev..593] 2026-05-06 21:44:48 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Warning: suricata: setrlimit unavailable.
-[19088 - Suricata-Main] 2026-05-06 21:44:48 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Info: cpu: CPUs/cores online: 12
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Info: suricata: Setting engine mode to IDS mode by default
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Info: exception-policy: master exception-policy set to: auto
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Info: logopenfile: fast output device (regular) initialized: fast.log
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Info: logopenfile: stats output device (regular) initialized: stats.log
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[13856 - Suricata-Main] 2026-05-06 21:55:40 Info: runmodes: Using 1 live device(s).
-[15612 - RX#01-\Dev..593] 2026-05-06 21:55:40 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[15612 - RX#01-\Dev..593] 2026-05-06 21:55:40 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[13856 - Suricata-Main] 2026-05-06 21:55:41 Warning: suricata: setrlimit unavailable.
-[13856 - Suricata-Main] 2026-05-06 21:55:41 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[15612 - RX#01-\Dev..593] 2026-05-06 21:56:33 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Info: cpu: CPUs/cores online: 12
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Info: suricata: Setting engine mode to IDS mode by default
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Info: exception-policy: master exception-policy set to: auto
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Info: logopenfile: fast output device (regular) initialized: fast.log
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Info: logopenfile: stats output device (regular) initialized: stats.log
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[21752 - Suricata-Main] 2026-05-07 12:01:31 Info: runmodes: Using 1 live device(s).
-[9140 - RX#01-\Dev..593] 2026-05-07 12:01:32 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[9140 - RX#01-\Dev..593] 2026-05-07 12:01:32 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[21752 - Suricata-Main] 2026-05-07 12:01:32 Warning: suricata: setrlimit unavailable.
-[21752 - Suricata-Main] 2026-05-07 12:01:32 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[9140 - RX#01-\Dev..593] 2026-05-07 12:01:35 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Info: cpu: CPUs/cores online: 12
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Info: suricata: Setting engine mode to IDS mode by default
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Info: exception-policy: master exception-policy set to: auto
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Info: logopenfile: fast output device (regular) initialized: fast.log
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Info: logopenfile: stats output device (regular) initialized: stats.log
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[16996 - Suricata-Main] 2026-05-07 12:26:07 Info: runmodes: Using 1 live device(s).
-[21140 - RX#01-\Dev..593] 2026-05-07 12:26:07 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[21140 - RX#01-\Dev..593] 2026-05-07 12:26:07 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[16996 - Suricata-Main] 2026-05-07 12:26:08 Warning: suricata: setrlimit unavailable.
-[16996 - Suricata-Main] 2026-05-07 12:26:08 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[21140 - RX#01-\Dev..593] 2026-05-07 12:28:20 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[15904 - Suricata-Main] 2026-05-07 19:07:04 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[15904 - Suricata-Main] 2026-05-07 19:07:04 Info: cpu: CPUs/cores online: 12
-[15904 - Suricata-Main] 2026-05-07 19:07:04 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[15904 - Suricata-Main] 2026-05-07 19:07:04 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[15904 - Suricata-Main] 2026-05-07 19:07:04 Info: suricata: Setting engine mode to IDS mode by default
-[15904 - Suricata-Main] 2026-05-07 19:07:04 Info: exception-policy: master exception-policy set to: auto
-[15904 - Suricata-Main] 2026-05-07 19:07:05 Info: win32-syscall: Found an MTU of 1450 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[15904 - Suricata-Main] 2026-05-07 19:07:05 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[15904 - Suricata-Main] 2026-05-07 19:07:05 Info: logopenfile: fast output device (regular) initialized: fast.log
-[15904 - Suricata-Main] 2026-05-07 19:07:05 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[15904 - Suricata-Main] 2026-05-07 19:07:05 Info: logopenfile: stats output device (regular) initialized: stats.log
-[15904 - Suricata-Main] 2026-05-07 19:07:05 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[15904 - Suricata-Main] 2026-05-07 19:07:05 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[15904 - Suricata-Main] 2026-05-07 19:07:05 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[15904 - Suricata-Main] 2026-05-07 19:07:05 Info: runmodes: Using 1 live device(s).
-[16668 - RX#01-\Dev..593] 2026-05-07 19:07:05 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[16668 - RX#01-\Dev..593] 2026-05-07 19:07:05 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1474
-[15904 - Suricata-Main] 2026-05-07 19:07:05 Warning: suricata: setrlimit unavailable.
-[15904 - Suricata-Main] 2026-05-07 19:07:05 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[16668 - RX#01-\Dev..593] 2026-05-07 19:07:34 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Info: cpu: CPUs/cores online: 12
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Info: suricata: Setting engine mode to IDS mode by default
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Info: exception-policy: master exception-policy set to: auto
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Info: win32-syscall: Found an MTU of 1450 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Info: logopenfile: fast output device (regular) initialized: fast.log
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Info: logopenfile: stats output device (regular) initialized: stats.log
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[14052 - Suricata-Main] 2026-05-09 11:43:36 Info: runmodes: Using 1 live device(s).
-[2560 - RX#01-\Dev..593] 2026-05-09 11:43:36 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[2560 - RX#01-\Dev..593] 2026-05-09 11:43:36 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1474
-[14052 - Suricata-Main] 2026-05-09 11:43:37 Warning: suricata: setrlimit unavailable.
-[14052 - Suricata-Main] 2026-05-09 11:43:37 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Info: cpu: CPUs/cores online: 12
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Info: suricata: Setting engine mode to IDS mode by default
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Info: exception-policy: master exception-policy set to: auto
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Info: win32-syscall: Found an MTU of 1450 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Info: logopenfile: fast output device (regular) initialized: fast.log
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Info: logopenfile: stats output device (regular) initialized: stats.log
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Info: runmodes: Using 1 live device(s).
-[2932 - RX#01-\Dev..593] 2026-05-09 11:43:48 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[2932 - RX#01-\Dev..593] 2026-05-09 11:43:48 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1474
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Warning: suricata: setrlimit unavailable.
-[12320 - Suricata-Main] 2026-05-09 11:43:48 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[2932 - RX#01-\Dev..593] 2026-05-09 11:44:12 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Info: cpu: CPUs/cores online: 12
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Notice: runmodes: thread stack size of 0 too small: setting to 512k
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Info: suricata: Setting engine mode to IDS mode by default
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Info: exception-policy: master exception-policy set to: auto
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Info: coredump-config: Configuring core dump is not yet supported on Windows.
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Info: logopenfile: fast output device (regular) initialized: fast.log
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Info: logopenfile: eve-log output device (regular) initialized: eve.json
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Info: logopenfile: stats output device (regular) initialized: stats.log
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
-[16832 - Suricata-Main] 2026-05-12 19:46:11 Info: runmodes: Using 1 live device(s).
-[17000 - RX#01-\Dev..593] 2026-05-12 19:46:11 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
-[17000 - RX#01-\Dev..593] 2026-05-12 19:46:11 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
-[16832 - Suricata-Main] 2026-05-12 19:46:12 Warning: suricata: setrlimit unavailable.
-[16832 - Suricata-Main] 2026-05-12 19:46:12 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
-[17000 - RX#01-\Dev..593] 2026-05-12 19:46:13 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Info: cpu: CPUs/cores online: 12
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Notice: runmodes: thread stack size of 0 too small: setting to 512k
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Info: suricata: Setting engine mode to IDS mode by default
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Info: exception-policy: master exception-policy set to: auto
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Info: coredump-config: Configuring core dump is not yet supported on Windows.
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Info: logopenfile: fast output device (regular) initialized: fast.log
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Info: logopenfile: stats output device (regular) initialized: stats.log
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[16536 - Suricata-Main] 2026-05-30 12:21:15 Info: runmodes: Using 1 live device(s).
+[13380 - RX#01-\Dev..593] 2026-05-30 12:21:16 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
+[13380 - RX#01-\Dev..593] 2026-05-30 12:21:16 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
+[16536 - Suricata-Main] 2026-05-30 12:21:16 Warning: suricata: setrlimit unavailable.
+[16536 - Suricata-Main] 2026-05-30 12:21:16 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
+[13380 - RX#01-\Dev..593] 2026-05-30 12:21:45 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Info: cpu: CPUs/cores online: 12
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Notice: runmodes: thread stack size of 0 too small: setting to 512k
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Info: suricata: Setting engine mode to IDS mode by default
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Info: exception-policy: master exception-policy set to: auto
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Info: coredump-config: Configuring core dump is not yet supported on Windows.
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Info: logopenfile: fast output device (regular) initialized: fast.log
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Info: logopenfile: stats output device (regular) initialized: stats.log
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[18292 - Suricata-Main] 2026-05-30 12:23:04 Info: runmodes: Using 1 live device(s).
+[21476 - RX#01-\Dev..593] 2026-05-30 12:23:04 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
+[21476 - RX#01-\Dev..593] 2026-05-30 12:23:04 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
+[18292 - Suricata-Main] 2026-05-30 12:23:05 Warning: suricata: setrlimit unavailable.
+[18292 - Suricata-Main] 2026-05-30 12:23:05 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
+[21476 - RX#01-\Dev..593] 2026-05-30 12:23:32 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Info: cpu: CPUs/cores online: 12
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Notice: runmodes: thread stack size of 0 too small: setting to 512k
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Info: suricata: Setting engine mode to IDS mode by default
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Info: exception-policy: master exception-policy set to: auto
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Info: coredump-config: Configuring core dump is not yet supported on Windows.
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Info: logopenfile: fast output device (regular) initialized: fast.log
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Info: logopenfile: stats output device (regular) initialized: stats.log
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[24556 - Suricata-Main] 2026-05-30 13:00:20 Info: runmodes: Using 1 live device(s).
+[23688 - RX#01-\Dev..593] 2026-05-30 13:00:20 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
+[23688 - RX#01-\Dev..593] 2026-05-30 13:00:20 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
+[24556 - Suricata-Main] 2026-05-30 13:00:21 Warning: suricata: setrlimit unavailable.
+[24556 - Suricata-Main] 2026-05-30 13:00:21 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
+[23688 - RX#01-\Dev..593] 2026-05-30 13:00:49 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Info: cpu: CPUs/cores online: 12
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Notice: runmodes: thread stack size of 0 too small: setting to 512k
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Info: suricata: Setting engine mode to IDS mode by default
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Info: exception-policy: master exception-policy set to: auto
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Info: coredump-config: Configuring core dump is not yet supported on Windows.
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Info: logopenfile: fast output device (regular) initialized: fast.log
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Info: logopenfile: stats output device (regular) initialized: stats.log
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[24180 - Suricata-Main] 2026-05-30 13:11:48 Info: runmodes: Using 1 live device(s).
+[14284 - RX#01-\Dev..593] 2026-05-30 13:11:48 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
+[14284 - RX#01-\Dev..593] 2026-05-30 13:11:48 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
+[24180 - Suricata-Main] 2026-05-30 13:11:49 Warning: suricata: setrlimit unavailable.
+[24180 - Suricata-Main] 2026-05-30 13:11:49 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
+[14284 - RX#01-\Dev..593] 2026-05-30 13:12:15 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Info: cpu: CPUs/cores online: 12
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Notice: runmodes: thread stack size of 0 too small: setting to 512k
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Info: suricata: Setting engine mode to IDS mode by default
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Info: exception-policy: master exception-policy set to: auto
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Info: coredump-config: Configuring core dump is not yet supported on Windows.
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Info: logopenfile: fast output device (regular) initialized: fast.log
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Info: logopenfile: stats output device (regular) initialized: stats.log
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[4888 - Suricata-Main] 2026-05-30 19:22:45 Info: runmodes: Using 1 live device(s).
+[6696 - RX#01-\Dev..593] 2026-05-30 19:22:46 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
+[6696 - RX#01-\Dev..593] 2026-05-30 19:22:46 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
+[4888 - Suricata-Main] 2026-05-30 19:22:46 Warning: suricata: setrlimit unavailable.
+[4888 - Suricata-Main] 2026-05-30 19:22:46 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
+[6696 - RX#01-\Dev..593] 2026-05-30 19:23:46 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[5732 - Suricata-Main] 2026-05-30 19:39:04 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
+[5732 - Suricata-Main] 2026-05-30 19:39:04 Info: cpu: CPUs/cores online: 12
+[5732 - Suricata-Main] 2026-05-30 19:39:04 Notice: runmodes: thread stack size of 0 too small: setting to 512k
+[5732 - Suricata-Main] 2026-05-30 19:39:04 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
+[5732 - Suricata-Main] 2026-05-30 19:39:04 Info: suricata: Setting engine mode to IDS mode by default
+[5732 - Suricata-Main] 2026-05-30 19:39:04 Info: exception-policy: master exception-policy set to: auto
+[5732 - Suricata-Main] 2026-05-30 19:39:05 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
+[5732 - Suricata-Main] 2026-05-30 19:39:05 Info: coredump-config: Configuring core dump is not yet supported on Windows.
+[5732 - Suricata-Main] 2026-05-30 19:39:05 Info: logopenfile: fast output device (regular) initialized: fast.log
+[5732 - Suricata-Main] 2026-05-30 19:39:05 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[5732 - Suricata-Main] 2026-05-30 19:39:05 Info: logopenfile: stats output device (regular) initialized: stats.log
+[5732 - Suricata-Main] 2026-05-30 19:39:05 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
+[5732 - Suricata-Main] 2026-05-30 19:39:05 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
+[5732 - Suricata-Main] 2026-05-30 19:39:05 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[5732 - Suricata-Main] 2026-05-30 19:39:05 Info: runmodes: Using 1 live device(s).
+[3480 - RX#01-\Dev..593] 2026-05-30 19:39:05 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
+[3480 - RX#01-\Dev..593] 2026-05-30 19:39:05 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
+[5732 - Suricata-Main] 2026-05-30 19:39:05 Warning: suricata: setrlimit unavailable.
+[5732 - Suricata-Main] 2026-05-30 19:39:05 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
+[3480 - RX#01-\Dev..593] 2026-05-30 19:39:33 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Info: cpu: CPUs/cores online: 12
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Notice: runmodes: thread stack size of 0 too small: setting to 512k
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Info: suricata: Setting engine mode to IDS mode by default
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Info: exception-policy: master exception-policy set to: auto
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Info: coredump-config: Configuring core dump is not yet supported on Windows.
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Info: logopenfile: fast output device (regular) initialized: fast.log
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Info: logopenfile: stats output device (regular) initialized: stats.log
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Info: runmodes: Using 1 live device(s).
+[14804 - RX#01-\Dev..593] 2026-05-31 13:10:49 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
+[14804 - RX#01-\Dev..593] 2026-05-31 13:10:49 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Warning: suricata: setrlimit unavailable.
+[18132 - Suricata-Main] 2026-05-31 13:10:49 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Info: cpu: CPUs/cores online: 12
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Notice: runmodes: thread stack size of 0 too small: setting to 512k
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Info: suricata: Setting engine mode to IDS mode by default
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Info: exception-policy: master exception-policy set to: auto
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Info: coredump-config: Configuring core dump is not yet supported on Windows.
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Info: logopenfile: fast output device (regular) initialized: fast.log
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Info: logopenfile: stats output device (regular) initialized: stats.log
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[13568 - Suricata-Main] 2026-05-31 13:10:59 Info: runmodes: Using 1 live device(s).
+[19400 - RX#01-\Dev..593] 2026-05-31 13:11:00 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
+[19400 - RX#01-\Dev..593] 2026-05-31 13:11:00 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
+[13568 - Suricata-Main] 2026-05-31 13:11:00 Warning: suricata: setrlimit unavailable.
+[13568 - Suricata-Main] 2026-05-31 13:11:00 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
+[19400 - RX#01-\Dev..593] 2026-05-31 13:11:36 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Info: cpu: CPUs/cores online: 12
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Notice: runmodes: thread stack size of 0 too small: setting to 512k
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Info: suricata: Setting engine mode to IDS mode by default
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Info: exception-policy: master exception-policy set to: auto
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Info: win32-syscall: Found an MTU of 1500 for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}'
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Info: coredump-config: Configuring core dump is not yet supported on Windows.
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Info: logopenfile: fast output device (regular) initialized: fast.log
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Info: logopenfile: stats output device (regular) initialized: stats.log
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Info: detect: 1 rule files processed. 4 rules successfully loaded, 0 rules failed, 0 rules skipped
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Warning: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Info: detect: 4 signatures processed. 2 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Info: runmodes: Using 1 live device(s).
+[2784 - RX#01-\Dev..593] 2026-06-02 15:18:30 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: running in 'auto' checksum mode. Detection of interface state will require 1000 packets
+[2784 - RX#01-\Dev..593] 2026-06-02 15:18:30 Info: pcap: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: snaplen set to 1524
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Warning: suricata: setrlimit unavailable.
+[10624 - Suricata-Main] 2026-06-02 15:18:30 Notice: threads: Threads created -> RX: 1 W: 12 FM: 1 FR: 1   Engine started.
+[2784 - RX#01-\Dev..593] 2026-06-02 15:19:11 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[14980 - Suricata-Main] 2026-07-15 09:31:07 Notice: suricata: This is Suricata version 8.0.4 RELEASE running in SYSTEM mode
+[14980 - Suricata-Main] 2026-07-15 09:31:07 Info: cpu: CPUs/cores online: 12
+[14980 - Suricata-Main] 2026-07-15 09:31:07 Notice: runmodes: thread stack size of 0 too small: setting to 512k
+[14980 - Suricata-Main] 2026-07-15 09:31:07 Info: device: \Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}: shortening device name to \Dev..593}
+[14980 - Suricata-Main] 2026-07-15 09:31:07 Info: suricata: Setting engine mode to IDS mode by default
+[14980 - Suricata-Main] 2026-07-15 09:31:07 Info: exception-policy: master exception-policy set to: auto
+[14980 - Suricata-Main] 2026-07-15 09:31:07 Warning: win32-syscall: Failure when trying to get MTU via syscall for '\Device\NPF_{325D86A6-3633-4029-93DA-F8E3EA306593}':  (0x00000490)
